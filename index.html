@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devpath — Parcours Développement Web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="topbar">
+        <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <span class="topbar-title">Devpath</span>
+        <span class="topbar-sub">Parcours Développement Web</span>
+    </div>
+
+    <div class="layout">
+
+        <aside class="sidebar" id="sidebar">
+            <nav>
+                <div class="nav-module" data-module="fundamentals">
+                    <button class="module-toggle active">
+                        <span class="module-icon">01</span>
+                        Les Fondamentaux
+                        <span class="chevron"></span>
+                    </button>
+                    <ul class="module-lessons open">
+                        <li><a href="#welcome" class="lesson-link active" data-page="welcome">Bienvenue</a></li>
+                        <li><a href="#html-structure" class="lesson-link" data-page="html-structure">HTML — Structure</a></li>
+                        <li><a href="#html-elements" class="lesson-link" data-page="html-elements">HTML — Éléments courants</a></li>
+                        <li><a href="#css-basics" class="lesson-link" data-page="css-basics">CSS — Les bases</a></li>
+                        <li><a href="#css-interactive" class="lesson-link" data-page="css-interactive">CSS — Démo interactive</a></li>
+                        <li><a href="#js-basics" class="lesson-link" data-page="js-basics">JavaScript — Les bases</a></li>
+                        <li><a href="#js-interactive" class="lesson-link" data-page="js-interactive">JavaScript — Pratique</a></li>
+                        <li><a href="#putting-together" class="lesson-link" data-page="putting-together">Tout assembler</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-module" data-module="react">
+                    <button class="module-toggle">
+                        <span class="module-icon">02</span>
+                        React
+                        <span class="chevron"></span>
+                    </button>
+                    <ul class="module-lessons">
+                        <li><a href="#react-intro" class="lesson-link" data-page="react-intro">Introduction à React</a></li>
+                        <li><a href="#react-components" class="lesson-link" data-page="react-components">Composants et Props</a></li>
+                        <li><a href="#react-state" class="lesson-link" data-page="react-state">État et Événements</a></li>
+                        <li><a href="#react-hooks" class="lesson-link" data-page="react-hooks">Les Hooks</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-module" data-module="backend">
+                    <button class="module-toggle">
+                        <span class="module-icon">03</span>
+                        Backend TypeScript
+                        <span class="chevron"></span>
+                    </button>
+                    <ul class="module-lessons">
+                        <li><a href="#ts-intro" class="lesson-link" data-page="ts-intro">TypeScript — Les bases</a></li>
+                        <li><a href="#ts-server" class="lesson-link" data-page="ts-server">Créer un serveur</a></li>
+                        <li><a href="#ts-api" class="lesson-link" data-page="ts-api">API REST</a></li>
+                        <li><a href="#ts-database" class="lesson-link" data-page="ts-database">Base de données</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-module" data-module="deploy">
+                    <button class="module-toggle">
+                        <span class="module-icon">04</span>
+                        Déploiement
+                        <span class="chevron"></span>
+                    </button>
+                    <ul class="module-lessons">
+                        <li><a href="#deploy-intro" class="lesson-link" data-page="deploy-intro">Introduction</a></li>
+                        <li><a href="#deploy-hosting" class="lesson-link" data-page="deploy-hosting">Hébergement</a></li>
+                        <li><a href="#deploy-ci" class="lesson-link" data-page="deploy-ci">CI/CD</a></li>
+                        <li><a href="#deploy-domain" class="lesson-link" data-page="deploy-domain">Nom de domaine et DNS</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="content-area">
+
+            <article id="welcome" class="page active">
+                <span class="page-label">Module 01 — Les Fondamentaux</span>
+                <h1>Bienvenue</h1>
+                <p class="lead">Ce parcours vous guide pas à pas dans le développement web, du HTML jusqu'au déploiement en production.</p>
+
+                <h2>Trois technologies, un métier</h2>
+                <p>Le développement frontend repose sur trois piliers. Chacun a un rôle précis :</p>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>HTML</h3>
+                        <p><strong>Structure</strong> — Le squelette de votre page. Il définit le contenu et son organisation.</p>
+                    </div>
+                    <div class="card">
+                        <h3>CSS</h3>
+                        <p><strong>Style</strong> — L'apparence visuelle. Couleurs, espacements, typographie, mise en page.</p>
+                    </div>
+                    <div class="card">
+                        <h3>JavaScript</h3>
+                        <p><strong>Comportement</strong> — L'interactivité. Répondre aux clics, manipuler le contenu, communiquer avec des serveurs.</p>
+                    </div>
+                </div>
+                <div class="callout">
+                    Ce site que vous consultez est lui-même construit uniquement avec ces trois technologies. Au fil des leçons, vous comprendrez comment chaque pièce fonctionne.
+                </div>
+
+                <h2>Le parcours complet</h2>
+                <p>Voici les quatre modules que vous allez explorer :</p>
+                <ul>
+                    <li><strong>Les Fondamentaux</strong> — HTML, CSS, JavaScript</li>
+                    <li><strong>React</strong> — Composants, état, hooks</li>
+                    <li><strong>Backend TypeScript</strong> — Serveurs, API, bases de données</li>
+                    <li><strong>Déploiement</strong> — Hébergement, CI/CD, domaines</li>
+                </ul>
+                <p>Avancez à votre rythme. Chaque leçon contient des exemples interactifs pour pratiquer immédiatement.</p>
+            </article>
+
+            <article id="html-structure" class="page">
+                <span class="page-label">Module 01 — Les Fondamentaux</span>
+                <h1>HTML — La Structure</h1>
+                <p class="lead">HTML (HyperText Markup Language) définit la structure et le contenu des pages web à l'aide d'<strong>éléments</strong> enveloppés dans des <strong>balises</strong>.</p>
+
+                <h2>Balises de base</h2>
+                <p>Chaque élément HTML est délimité par une balise ouvrante et une balise fermante :</p>
+                <div class="code-block">
+                    <code>&lt;h1&gt;Ceci est un titre&lt;/h1&gt;</code>
+                    <code>&lt;p&gt;Ceci est un paragraphe&lt;/p&gt;</code>
+                    <code>&lt;button&gt;Cliquez-moi&lt;/button&gt;</code>
+                </div>
+
+                <h2>Rendu visuel</h2>
+                <p>Voici le résultat que ces balises produisent dans le navigateur :</p>
+                <div class="demo">
+                    <div class="demo-result">
+                        <h1>Ceci est un titre</h1>
+                        <p>Ceci est un paragraphe</p>
+                        <button>Cliquez-moi</button>
+                    </div>
+                </div>
+
+                <div class="callout">
+                    <strong>Astuce</strong> — La plupart des balises viennent par paires (ouvrante et fermante), mais certaines comme <code>&lt;img&gt;</code> et <code>&lt;br&gt;</code> sont auto-fermantes.
+                </div>
+            </article>
+
+            <article id="html-elements" class="page">
+                <span class="page-label">Module 01 — Les Fondamentaux</span>
+                <h1>HTML — Éléments courants</h1>
+                <p class="lead">Voici les éléments que vous utiliserez le plus souvent pour construire vos pages.</p>
+
+                <h2>Conteneurs</h2>
+                <ul>
+                    <li><code>&lt;div&gt;</code> — Conteneur de bloc pour regrouper du contenu</li>
+                    <li><code>&lt;span&gt;</code> — Conteneur en ligne pour styliser du texte</li>
+                    <li><code>&lt;section&gt;</code> — Section thématique d'une page</li>
+                    <li><code>&lt;article&gt;</code> — Contenu autonome et indépendant</li>
+                </ul>
+
+                <h2>Contenu</h2>
+                <ul>
+                    <li><code>&lt;h1&gt;</code> à <code>&lt;h6&gt;</code> — Titres, du plus grand au plus petit</li>
+                    <li><code>&lt;p&gt;</code> — Paragraphe de texte</li>
+                    <li><code>&lt;a href="url"&gt;</code> — Lien vers une autre page</li>
+                    <li><code>&lt;img src="image.jpg"&gt;</code> — Image</li>
+                    <li><code>&lt;ul&gt;</code> et <code>&lt;li&gt;</code> — Liste à puces</li>
+                </ul>
+
+                <h2>Formulaires</h2>
+                <ul>
+                    <li><code>&lt;form&gt;</code> — Conteneur de formulaire</li>
+                    <li><code>&lt;input&gt;</code> — Champ de saisie</li>
+                    <li><code>&lt;button&gt;</code> — Bouton d'action</li>
+                    <li><code>&lt;label&gt;</code> — Étiquette associée à un champ</li>
+                </ul>
+            </article>
+
+            <article id="css-basics" class="page">
+                <span class="page-label">Module 01 — Les Fondamentaux</span>
+                <h1>CSS — Les bases</h1>
+                <p class="lead">CSS (Cascading Style Sheets) contrôle l'apparence des éléments HTML : couleurs, tailles, espacements et mise en page.</p>
+
+                <h2>Syntaxe</h2>
+                <p>Une règle CSS cible un élément (le sélecteur) et lui applique des propriétés :</p>
+                <div class="code-block">
+                    <code>selecteur {</code>
+                    <code>  propriété: valeur;</code>
+                    <code>}</code>
+                </div>
+
+                <h2>Sans CSS vs. avec CSS</h2>
+                <div class="demo">
+                    <h3>Sans CSS :</h3>
+                    <div class="demo-result demo-plain">
+                        <p>Texte brut sans aucun style appliqué</p>
+                    </div>
+                    <h3>Avec CSS :</h3>
+                    <div class="demo-result demo-styled">
+                        <p class="styled-text">Texte stylisé avec couleurs et effets</p>
+                    </div>
+                </div>
+
+                <h2>Propriétés courantes</h2>
+                <ul>
+                    <li><code>color</code> — Couleur du texte</li>
+                    <li><code>background-color</code> — Couleur de fond</li>
+                    <li><code>font-size</code> — Taille du texte</li>
+                    <li><code>margin</code> — Espace à l'extérieur d'un élément</li>
+                    <li><code>padding</code> — Espace à l'intérieur d'un élément</li>
+                    <li><code>border</code> — Bordure autour d'un élément</li>
+                </ul>
+            </article>
+
+            <article id="css-interactive" class="page">
+                <span class="page-label">Module 01 — Les Fondamentaux</span>
+                <h1>CSS — Démo interactive</h1>
+                <p class="lead">Expérimentez avec les propriétés CSS en temps réel.</p>
+
+                <h2>Modifier un élément</h2>
+                <p>Cliquez sur les boutons pour changer les propriétés CSS de l'élément ci-dessous :</p>
+                <div class="demo">
+                    <div id="css-demo-box" class="css-demo-box">Stylisez-moi !</div>
+                    <div class="controls">
+                        <button onclick="changeColor()">Changer Couleur</button>
+                        <button onclick="changeSize()">Changer Taille</button>
+                        <button onclick="addBorder()">Basculer Bordure</button>
+                    </div>
+                </div>
+            </article>
+
+            <article id="js-basics" class="page">
+                <span class="page-label">Module 01 — Les Fondamentaux</span>
+                <h1>JavaScript — Les bases</h1>
+                <p class="lead">JavaScript ajoute de l'interactivité aux sites web. Il répond aux actions des utilisateurs, manipule le contenu et effectue des calculs.</p>
+
+                <h2>Variables et fonctions</h2>
+                <div class="code-block">
+                    <code>// Les variables stockent des données</code>
+                    <code>let nom = "Étudiant";</code>
+                    <code></code>
+                    <code>// Les fonctions effectuent des actions</code>
+                    <code>function saluer() {</code>
+                    <code>  alert("Bonjour, " + nom);</code>
+                    <code>}</code>
+                </div>
+
+                <h2>Ce que JavaScript peut faire</h2>
+                <ul>
+                    <li>Répondre aux clics, mouvements de souris, saisies clavier</li>
+                    <li>Modifier le contenu HTML et les styles CSS dynamiquement</li>
+                    <li>Valider les données de formulaire avant soumission</li>
+                    <li>Créer des animations et des effets visuels</li>
+                    <li>Récupérer des données depuis des serveurs (APIs)</li>
+                </ul>
+            </article>
+
+            <article id="js-interactive" class="page">
+                <span class="page-label">Module 01 — Les Fondamentaux</span>
+                <h1>JavaScript — Pratique</h1>
+                <p class="lead">Deux mini-projets pour mettre en pratique les concepts JavaScript.</p>
+
+                <h2>Compteur interactif</h2>
+                <div class="demo">
+                    <div class="counter-demo">
+                        <div class="counter-display">
+                            <span id="counter">0</span>
+                        </div>
+                        <div class="controls">
+                            <button onclick="incrementCounter()">+ 1</button>
+                            <button onclick="decrementCounter()">- 1</button>
+                            <button onclick="resetCounter()">Réinitialiser</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>Manipulateur de texte</h2>
+                <div class="demo">
+                    <input type="text" id="user-input" placeholder="Tapez quelque chose...">
+                    <div class="controls">
+                        <button onclick="makeUppercase()">MAJUSCULES</button>
+                        <button onclick="makeLowercase()">minuscules</button>
+                        <button onclick="reverseText()">Inverser</button>
+                    </div>
+                    <p id="output-text"></p>
+                </div>
+            </article>
+
+            <article id="putting-together" class="page">
+                <span class="page-label">Module 01 — Les Fondamentaux</span>
+                <h1>Tout assembler</h1>
+                <p class="lead">La magie opère quand HTML, CSS et JavaScript travaillent en équipe.</p>
+
+                <h2>Le processus</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>1. HTML crée la structure</h3>
+                        <p>Définit quels éléments existent sur la page.</p>
+                    </div>
+                    <div class="card">
+                        <h3>2. CSS stylise l'apparence</h3>
+                        <p>Rend le tout beau et organisé.</p>
+                    </div>
+                    <div class="card">
+                        <h3>3. JS ajoute l'interactivité</h3>
+                        <p>Fait réagir la page aux actions des utilisateurs.</p>
+                    </div>
+                </div>
+
+                <h2>Mini projet : Sélecteur de couleurs</h2>
+                <p>Combinez HTML (structure), CSS (style), et JavaScript (comportement) :</p>
+                <div class="demo">
+                    <div id="color-display" class="color-display">Choisissez des couleurs ci-dessous</div>
+                    <div class="color-picker-controls">
+                        <label>
+                            Fond
+                            <input type="color" id="bg-color" value="#8b7235" onchange="updateColors()">
+                        </label>
+                        <label>
+                            Texte
+                            <input type="color" id="text-color" value="#ffffff" onchange="updateColors()">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="callout callout-success">
+                    <strong>Félicitations !</strong> Vous maîtrisez maintenant les bases du développement frontend. Le meilleur moyen de progresser est de construire des projets. Continuez vers le module React pour aller plus loin.
+                </div>
+            </article>
+
+            <!-- React Module Pages -->
+            <article id="react-intro" class="page">
+                <span class="page-label">Module 02 — React</span>
+                <h1>Introduction à React</h1>
+                <p class="lead">React est une bibliothèque JavaScript créée par Meta pour construire des interfaces utilisateur à base de composants réutilisables.</p>
+
+                <h2>Pourquoi React ?</h2>
+                <ul>
+                    <li><strong>Composants</strong> — Découpez votre interface en blocs indépendants et réutilisables</li>
+                    <li><strong>DOM Virtuel</strong> — React met à jour uniquement ce qui change, rendant l'interface rapide</li>
+                    <li><strong>Écosystème</strong> — Des milliers de bibliothèques et un marché de l'emploi très actif</li>
+                </ul>
+
+                <h2>Votre premier composant</h2>
+                <div class="code-block">
+                    <code>function Bonjour({ nom }) {</code>
+                    <code>  return &lt;h1&gt;Bonjour, {nom} !&lt;/h1&gt;;</code>
+                    <code>}</code>
+                </div>
+                <div class="callout">
+                    <strong>Prérequis</strong> — Assurez-vous de maîtriser HTML, CSS et JavaScript (Module 01) avant de commencer React.
+                </div>
+            </article>
+
+            <article id="react-components" class="page">
+                <span class="page-label">Module 02 — React</span>
+                <h1>Composants et Props</h1>
+                <p class="lead">Les composants sont les briques de base de React. Les props permettent de leur transmettre des données.</p>
+
+                <h2>Créer un composant</h2>
+                <p>Un composant est une fonction qui retourne du JSX (un mélange de JavaScript et HTML) :</p>
+                <div class="code-block">
+                    <code>function Carte({ titre, description }) {</code>
+                    <code>  return (</code>
+                    <code>    &lt;div className="carte"&gt;</code>
+                    <code>      &lt;h2&gt;{titre}&lt;/h2&gt;</code>
+                    <code>      &lt;p&gt;{description}&lt;/p&gt;</code>
+                    <code>    &lt;/div&gt;</code>
+                    <code>  );</code>
+                    <code>}</code>
+                </div>
+
+                <h2>Utiliser un composant</h2>
+                <div class="code-block">
+                    <code>&lt;Carte</code>
+                    <code>  titre="Mon premier composant"</code>
+                    <code>  description="Les props sont comme des arguments de fonction."</code>
+                    <code>/&gt;</code>
+                </div>
+            </article>
+
+            <article id="react-state" class="page">
+                <span class="page-label">Module 02 — React</span>
+                <h1>État et Événements</h1>
+                <p class="lead">L'état (state) permet à vos composants de garder en mémoire des informations et de se mettre à jour dynamiquement.</p>
+
+                <h2>useState</h2>
+                <div class="code-block">
+                    <code>import { useState } from 'react';</code>
+                    <code></code>
+                    <code>function Compteur() {</code>
+                    <code>  const [count, setCount] = useState(0);</code>
+                    <code></code>
+                    <code>  return (</code>
+                    <code>    &lt;button onClick={() =&gt; setCount(count + 1)}&gt;</code>
+                    <code>      Clics : {count}</code>
+                    <code>    &lt;/button&gt;</code>
+                    <code>  );</code>
+                    <code>}</code>
+                </div>
+
+                <div class="callout">
+                    <strong>Règle clé</strong> — Ne modifiez jamais l'état directement. Utilisez toujours la fonction setter (<code>setCount</code>, pas <code>count = 5</code>).
+                </div>
+            </article>
+
+            <article id="react-hooks" class="page">
+                <span class="page-label">Module 02 — React</span>
+                <h1>Les Hooks</h1>
+                <p class="lead">Les hooks sont des fonctions qui permettent d'utiliser l'état et d'autres fonctionnalités React dans vos composants fonctionnels.</p>
+
+                <h2>Hooks essentiels</h2>
+                <ul>
+                    <li><code>useState</code> — Gérer l'état local d'un composant</li>
+                    <li><code>useEffect</code> — Exécuter du code après le rendu (appels API, timers...)</li>
+                    <li><code>useRef</code> — Accéder directement à un élément du DOM</li>
+                    <li><code>useContext</code> — Partager des données entre composants sans props</li>
+                </ul>
+
+                <h2>Exemple : useEffect</h2>
+                <div class="code-block">
+                    <code>import { useState, useEffect } from 'react';</code>
+                    <code></code>
+                    <code>function Timer() {</code>
+                    <code>  const [seconds, setSeconds] = useState(0);</code>
+                    <code></code>
+                    <code>  useEffect(() =&gt; {</code>
+                    <code>    const id = setInterval(() =&gt; {</code>
+                    <code>      setSeconds(s =&gt; s + 1);</code>
+                    <code>    }, 1000);</code>
+                    <code>    return () =&gt; clearInterval(id);</code>
+                    <code>  }, []);</code>
+                    <code></code>
+                    <code>  return &lt;p&gt;{seconds} secondes&lt;/p&gt;;</code>
+                    <code>}</code>
+                </div>
+            </article>
+
+            <!-- Backend TypeScript Module Pages -->
+            <article id="ts-intro" class="page">
+                <span class="page-label">Module 03 — Backend TypeScript</span>
+                <h1>TypeScript — Les bases</h1>
+                <p class="lead">TypeScript ajoute le typage statique à JavaScript, rendant votre code plus fiable et facile à maintenir.</p>
+
+                <h2>Pourquoi TypeScript ?</h2>
+                <ul>
+                    <li><strong>Détection d'erreurs</strong> — Les bugs sont attrapés avant l'exécution</li>
+                    <li><strong>Autocomplétion</strong> — Votre éditeur comprend mieux votre code</li>
+                    <li><strong>Documentation vivante</strong> — Les types décrivent votre code</li>
+                </ul>
+
+                <h2>Syntaxe de base</h2>
+                <div class="code-block">
+                    <code>// Typer une variable</code>
+                    <code>let nom: string = "Aliou";</code>
+                    <code>let age: number = 25;</code>
+                    <code></code>
+                    <code>// Typer une fonction</code>
+                    <code>function saluer(nom: string): string {</code>
+                    <code>  return `Bonjour, ${nom} !`;</code>
+                    <code>}</code>
+                </div>
+            </article>
+
+            <article id="ts-server" class="page">
+                <span class="page-label">Module 03 — Backend TypeScript</span>
+                <h1>Créer un serveur</h1>
+                <p class="lead">Avec Bun et TypeScript, créer un serveur web est remarquablement simple.</p>
+
+                <h2>Un serveur minimal avec Bun</h2>
+                <div class="code-block">
+                    <code>const server = Bun.serve({</code>
+                    <code>  port: 3000,</code>
+                    <code>  fetch(req: Request): Response {</code>
+                    <code>    return new Response("Bonjour le monde !");</code>
+                    <code>  },</code>
+                    <code>});</code>
+                    <code></code>
+                    <code>console.log(`Serveur sur http://localhost:${server.port}`);</code>
+                </div>
+
+                <div class="callout">
+                    <strong>Le saviez-vous ?</strong> — Ce site utilise exactement ce type de serveur Bun. Regardez le fichier <code>server.js</code> du projet !
+                </div>
+            </article>
+
+            <article id="ts-api" class="page">
+                <span class="page-label">Module 03 — Backend TypeScript</span>
+                <h1>API REST</h1>
+                <p class="lead">Une API REST permet à votre frontend de communiquer avec votre backend via des requêtes HTTP.</p>
+
+                <h2>Les méthodes HTTP</h2>
+                <ul>
+                    <li><code>GET</code> — Lire des données</li>
+                    <li><code>POST</code> — Créer des données</li>
+                    <li><code>PUT</code> — Mettre à jour des données</li>
+                    <li><code>DELETE</code> — Supprimer des données</li>
+                </ul>
+
+                <h2>Exemple : endpoint JSON</h2>
+                <div class="code-block">
+                    <code>fetch(req: Request): Response {</code>
+                    <code>  const url = new URL(req.url);</code>
+                    <code></code>
+                    <code>  if (url.pathname === "/api/users") {</code>
+                    <code>    const users = [</code>
+                    <code>      { id: 1, nom: "Aliou" },</code>
+                    <code>      { id: 2, nom: "Fatou" },</code>
+                    <code>    ];</code>
+                    <code>    return Response.json(users);</code>
+                    <code>  }</code>
+                    <code></code>
+                    <code>  return new Response("Not found", { status: 404 });</code>
+                    <code>}</code>
+                </div>
+            </article>
+
+            <article id="ts-database" class="page">
+                <span class="page-label">Module 03 — Backend TypeScript</span>
+                <h1>Base de données</h1>
+                <p class="lead">Stocker et récupérer des données persistantes est essentiel pour toute application web.</p>
+
+                <h2>Options populaires</h2>
+                <ul>
+                    <li><strong>SQLite</strong> — Base de données locale, simple, intégrée à Bun</li>
+                    <li><strong>PostgreSQL</strong> — Base relationnelle puissante pour la production</li>
+                    <li><strong>MongoDB</strong> — Base NoSQL orientée documents</li>
+                </ul>
+
+                <h2>SQLite avec Bun</h2>
+                <div class="code-block">
+                    <code>import { Database } from "bun:sqlite";</code>
+                    <code></code>
+                    <code>const db = new Database("app.db");</code>
+                    <code></code>
+                    <code>db.run(`CREATE TABLE IF NOT EXISTS users (</code>
+                    <code>  id INTEGER PRIMARY KEY AUTOINCREMENT,</code>
+                    <code>  nom TEXT NOT NULL</code>
+                    <code>)`);</code>
+                    <code></code>
+                    <code>db.run("INSERT INTO users (nom) VALUES (?)", ["Aliou"]);</code>
+                    <code>const users = db.query("SELECT * FROM users").all();</code>
+                </div>
+            </article>
+
+            <!-- Deployment Module Pages -->
+            <article id="deploy-intro" class="page">
+                <span class="page-label">Module 04 — Déploiement</span>
+                <h1>Introduction au déploiement</h1>
+                <p class="lead">Déployer, c'est rendre votre application accessible au monde entier sur Internet.</p>
+
+                <h2>Le processus</h2>
+                <ul>
+                    <li><strong>Développement local</strong> — Vous codez sur votre machine</li>
+                    <li><strong>Build</strong> — Votre code est optimisé pour la production</li>
+                    <li><strong>Déploiement</strong> — Le code optimisé est envoyé sur un serveur</li>
+                    <li><strong>En ligne</strong> — Les utilisateurs accèdent à votre site</li>
+                </ul>
+            </article>
+
+            <article id="deploy-hosting" class="page">
+                <span class="page-label">Module 04 — Déploiement</span>
+                <h1>Hébergement</h1>
+                <p class="lead">Choisir le bon hébergeur dépend du type de projet que vous construisez.</p>
+
+                <h2>Sites statiques (HTML/CSS/JS)</h2>
+                <ul>
+                    <li><strong>Netlify</strong> — Déploiement automatique depuis Git</li>
+                    <li><strong>Vercel</strong> — Optimisé pour les frameworks modernes</li>
+                    <li><strong>GitHub Pages</strong> — Gratuit pour les projets open source</li>
+                </ul>
+
+                <h2>Applications avec serveur</h2>
+                <ul>
+                    <li><strong>Railway</strong> — Simple et rapide pour les débutants</li>
+                    <li><strong>Fly.io</strong> — Conteneurs proches de vos utilisateurs</li>
+                    <li><strong>VPS</strong> — Contrôle total (DigitalOcean, Hetzner)</li>
+                </ul>
+            </article>
+
+            <article id="deploy-ci" class="page">
+                <span class="page-label">Module 04 — Déploiement</span>
+                <h1>CI/CD</h1>
+                <p class="lead">L'intégration continue et le déploiement continu automatisent les tests et la mise en production.</p>
+
+                <h2>Le principe</h2>
+                <div class="code-block">
+                    <code># .github/workflows/deploy.yml</code>
+                    <code>name: Deploy</code>
+                    <code>on:</code>
+                    <code>  push:</code>
+                    <code>    branches: [main]</code>
+                    <code>jobs:</code>
+                    <code>  deploy:</code>
+                    <code>    runs-on: ubuntu-latest</code>
+                    <code>    steps:</code>
+                    <code>      - uses: actions/checkout@v4</code>
+                    <code>      - run: bun install</code>
+                    <code>      - run: bun run build</code>
+                    <code>      - run: bun run deploy</code>
+                </div>
+                <p>Chaque <code>git push</code> sur <code>main</code> déclenche automatiquement les tests et le déploiement.</p>
+            </article>
+
+            <article id="deploy-domain" class="page">
+                <span class="page-label">Module 04 — Déploiement</span>
+                <h1>Nom de domaine et DNS</h1>
+                <p class="lead">Un nom de domaine est l'adresse lisible qui pointe vers votre serveur.</p>
+
+                <h2>Comment ça fonctionne</h2>
+                <ul>
+                    <li><strong>Domaine</strong> — L'adresse lisible (<code>monsite.com</code>)</li>
+                    <li><strong>DNS</strong> — Traduit le domaine en adresse IP du serveur</li>
+                    <li><strong>Enregistrement A</strong> — Pointe vers l'IP de votre serveur</li>
+                    <li><strong>CNAME</strong> — Pointe vers un autre domaine (utilisé par Netlify, Vercel)</li>
+                </ul>
+
+                <h2>Étapes</h2>
+                <p>1. Achetez un domaine (Namecheap, Gandi, OVH)<br>
+                   2. Configurez les DNS chez votre hébergeur<br>
+                   3. Ajoutez le domaine dans votre plateforme de déploiement<br>
+                   4. Activez HTTPS (souvent automatique)</p>
+
+                <div class="callout callout-success">
+                    <strong>Bravo !</strong> Vous avez terminé l'ensemble du parcours. Vous avez maintenant les bases pour construire, développer et déployer des applications web complètes. Continuez à pratiquer !
+                </div>
+            </article>
+
+        </main>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
